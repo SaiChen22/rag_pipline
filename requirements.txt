@@ -1,0 +1,25 @@
+# RAG Pipeline — Option C dependencies
+# Each package is best-in-class at exactly one job
+
+# ── Web Crawling ─────────────────────────────────────────────────────────
+crawl4ai>=0.4.0              # async JS-aware crawler, markdown output
+
+# ── Embeddings ───────────────────────────────────────────────────────────
+sentence-transformers>=3.0.0  # local embeddings, no API key needed
+torch>=2.0.0                  # backend for sentence-transformers
+
+# ── Vector Store ─────────────────────────────────────────────────────────
+chromadb>=0.5.0               # local persistent vector DB
+
+# ── LLM ─────────────────────────────────────────────────────────────────
+anthropic>=0.40.0             # Claude API client
+
+# ── API Framework ────────────────────────────────────────────────────────
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0      # .env file support
+
+# ── Evaluation ───────────────────────────────────────────────────────────
+ragas>=0.2.0                  # RAG evaluation metrics
+datasets>=2.0.0               # HuggingFace dataset format (required by ragas)
